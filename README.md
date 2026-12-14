@@ -20,9 +20,17 @@
 </h2>
 
 - **14-year-old student from Venezuela** 🇻🇪 teaching himself **full-stack web engineering** from first principles.
-- **Learning in public:** build → break → read the error → fix → commit. Real projects over tutorial-watching.
+- **How I learn:** build → break → read the error → fix → commit. Real projects over tutorial-watching.
 - **AI-assisted workflow:** AI as a pair programmer, but every line that ships has to be understood first.
 - **Off-screen:** chess ([Chess.com — enogma](https://www.chess.com/member/enogma)), Linux tinkering and PC hardware.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider-dark.svg" width="720" alt="">
+  </picture>
+</p>
 
 <h2>
   <picture>
@@ -47,6 +55,14 @@
 <p>
   <a href="https://verbalia.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-live-light.svg"><img src="./assets/pill-live-dark.svg" height="27" alt="Live app"></picture></a>
   <a href="https://github.com/gershift/verbalia"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/pill-repo-light.svg"><img src="./assets/pill-repo-dark.svg" height="27" alt="Source code"></picture></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider-dark.svg" width="720" alt="">
+  </picture>
 </p>
 
 <h2>
@@ -79,6 +95,14 @@
 | **Data & State** | Zustand · IndexedDB · Prisma · Neon (PostgreSQL) |
 | **Runtime & Tooling** | VSCodium · Bun · Git · GitHub · Vercel |
 | **Learning next** | Backend APIs & auth · testing in depth · real databases |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider-dark.svg" width="720" alt="">
+  </picture>
+</p>
 
 <h2>
   <picture>
@@ -131,6 +155,14 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider-dark.svg" width="720" alt="">
+  </picture>
+</p>
+
 <h2>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-connect-dark.svg">
@@ -145,5 +177,9 @@
 </p>
 
 <p align="center">
-  <sub>Gerson Gonzalez · Venezuela · learning in public, one commit at a time</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg">
+    <img src="./assets/divider-dark.svg" width="720" alt="">
+  </picture>
 </p>
