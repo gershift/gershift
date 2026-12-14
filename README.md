@@ -1,13 +1,25 @@
-<h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-    <img src="./assets/hero-dark.svg" width="780" alt="Gerson Gonzalez (@gershift) — 14-year-old student from Venezuela learning full-stack engineering in public">
-  </picture>
-  <br><br>
+<div align="center">
+<pre>██████╗ ███████╗██████╗ ███████╗██╗  ██╗██╗███████╗████████╗
+██╔════╝ ██╔════╝██╔══██╗██╔════╝██║  ██║██║██╔════╝╚══██╔══╝
+██║  ███╗█████╗  ██████╔╝███████╗███████║██║█████╗     ██║
+██║   ██║██╔══╝  ██╔══██╗╚════██║██╔══██║██║██╔══╝     ██║
+╚██████╔╝███████╗██║  ██║███████║██║  ██║██║██║        ██║
+ ╚═════╝ ╚══════╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝╚═╝        ╚═╝</pre>
+<pre>$ cat /etc/gershift.conf
+┌─────────────────────────────────────────────────────────────────┐
+│  HANDLE      :: gershift                                        │
+│  NAME        :: Gerson                                          │
+│  ROLE        :: Student &amp; Aspiring Full-Stack Engineer          │
+│  LOCATION    :: Venezuela                                       │
+│  WORKFLOW    :: VSCodium · Vercel · Neon · AI-Assisted Builds   │
+│  EXPLORING   :: HTML · CSS · JS · TypeScript · Python · Next.js │
+└─────────────────────────────────────────────────────────────────┘
+gerson@venezuela:~$ █</pre>
+<p>
   <a href="https://www.chess.com/member/enogma"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-chess-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-chess-light.svg"><img src="./assets/btn-chess-dark.svg" height="42" alt="Chess.com — enogma"></picture></a>
   <a href="https://verbalia.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-live-light.svg"><img src="./assets/btn-live-dark.svg" height="42" alt="Play Verbalia — live app"></picture></a>
-</h1>
+</p>
+</div>
 
 <h2>
   <picture>
@@ -49,29 +61,33 @@
 
 <h2>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-more-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-more-light.svg">
-    <img src="./assets/sec-more-dark.svg" width="720" alt="More builds">
-  </picture>
-</h2>
-
-- **[FreeChess](https://github.com/gershift/freechess3)** (`TypeScript`) — web chess, built as a hands-on frontend exercise.
-- **[VroVault](https://github.com/gershift/VroVault)** (`Python`) — a family accounts & password manager built with an AI-assisted workflow.
-
-<h2>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/sec-stack-light.svg">
     <img src="./assets/sec-stack-dark.svg" width="720" alt="Stack and roadmap">
   </picture>
 </h2>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma">
+  <img src="https://img.shields.io/badge/Bun-black?style=for-the-badge&logo=bun&logoColor=FBF0DF" alt="Bun">
+  <img src="https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+</p>
+
 | Layer | Tools |
 | :--- | :--- |
-| **Languages** | HTML · CSS · JavaScript · TypeScript · Python |
-| **Frameworks & UI** | Next.js · React · Tailwind CSS · shadcn/ui |
 | **Data & State** | Zustand · IndexedDB · Prisma · Neon (PostgreSQL) |
-| **Runtime & Tooling** | Bun · VSCodium · Git · GitHub · Vercel |
+| **Runtime & Tooling** | VSCodium · Bun · Git · GitHub · Vercel |
 | **Learning next** | Backend APIs & auth · testing in depth · real databases |
 
 <h2>
