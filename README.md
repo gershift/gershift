@@ -20,7 +20,6 @@
 </h2>
 
 - **14-year-old student from Venezuela** 🇻🇪 teaching himself **full-stack web engineering** from first principles.
-- **How I learn:** build → break → read the error → fix → commit. Real projects over tutorial-watching.
 - **AI-assisted workflow:** AI as a pair programmer, but every line that ships has to be understood first.
 - **Off-screen:** chess ([Chess.com — enogma](https://www.chess.com/member/enogma)), Linux tinkering and PC hardware.
 
