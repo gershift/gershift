@@ -1,24 +1,14 @@
 <div align="center">
-<pre>██████╗ ███████╗██████╗ ███████╗██╗  ██╗██╗███████╗████████╗
-██╔════╝ ██╔════╝██╔══██╗██╔════╝██║  ██║██║██╔════╝╚══██╔══╝
-██║  ███╗█████╗  ██████╔╝███████╗███████║██║█████╗     ██║
-██║   ██║██╔══╝  ██╔══██╗╚════██║██╔══██║██║██╔══╝     ██║
-╚██████╔╝███████╗██║  ██║███████║██║  ██║██║██║        ██║
- ╚═════╝ ╚══════╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝╚═╝        ╚═╝</pre>
-<pre>$ cat /etc/gershift.conf
-┌─────────────────────────────────────────────────────────────────┐
-│  HANDLE      :: gershift                                        │
-│  NAME        :: Gerson                                          │
-│  ROLE        :: Student &amp; Aspiring Full-Stack Engineer          │
-│  LOCATION    :: Venezuela                                       │
-│  WORKFLOW    :: VSCodium · Vercel · Neon · AI-Assisted Builds   │
-│  EXPLORING   :: HTML · CSS · JS · TypeScript · Python · Next.js │
-└─────────────────────────────────────────────────────────────────┘
-gerson@venezuela:~$ █</pre>
-<p>
-  <a href="https://www.chess.com/member/enogma"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-chess-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-chess-light.svg"><img src="./assets/btn-chess-dark.svg" height="42" alt="Chess.com — enogma"></picture></a>
-  <a href="https://verbalia.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-live-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-live-light.svg"><img src="./assets/btn-live-dark.svg" height="42" alt="Play Verbalia — live app"></picture></a>
-</p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
+    <img src="./assets/terminal-dark.svg" width="800" alt="Gerson (gershift) — terminal with ASCII banner and system config">
+  </picture>
+  <p>
+    <a href="https://discord.com/users/767526624102055947"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+    <a href="https://www.chess.com/member/enogma"><img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Chess.com"></a>
+    <a href="https://verbalia.vercel.app"><img src="https://img.shields.io/badge/Play_Verbalia-0284C7?style=for-the-badge&logo=rocket&logoColor=white" alt="Play Verbalia"></a>
+  </p>
 </div>
 
 <h2>
@@ -68,20 +58,20 @@ gerson@venezuela:~$ █</pre>
 </h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/HTML5-1E293B?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1E293B?style=for-the-badge&logo=css3&logoColor=38bdf8" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-1E293B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-1E293B?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma">
-  <img src="https://img.shields.io/badge/Bun-black?style=for-the-badge&logo=bun&logoColor=FBF0DF" alt="Bun">
-  <img src="https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Next.js-1E293B?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/React-1E293B?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Tailwind-1E293B?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Prisma-1E293B?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma">
+  <img src="https://img.shields.io/badge/Bun-1E293B?style=for-the-badge&logo=bun&logoColor=FBF0DF" alt="Bun">
+  <img src="https://img.shields.io/badge/Vercel-1E293B?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
 </p>
 
 | Layer | Tools |
@@ -100,18 +90,10 @@ gerson@venezuela:~$ █</pre>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=gershift&show_icons=true&hide_border=true&bg_color=00000000&title_color=38bdf8&text_color=a9c2da&icon_color=38bdf8">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=gershift&show_icons=true&hide_border=true&bg_color=00000000&title_color=0284c7&text_color=475569&icon_color=0284c7">
-    <img src="https://github-readme-stats.vercel.app/api?username=gershift&show_icons=true&hide_border=true&bg_color=00000000&title_color=38bdf8&text_color=a9c2da&icon_color=38bdf8" width="414" alt="GitHub stats">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=gershift&show_icons=true&hide_border=true&bg_color=00000000&title_color=38bdf8&text_color=a9c2da&icon_color=38bdf8&include_all_commits=true&count_private=true&rank_icon=github">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=gershift&show_icons=true&hide_border=true&bg_color=00000000&title_color=0284c7&text_color=475569&icon_color=0284c7&include_all_commits=true&count_private=true&rank_icon=github">
+    <img src="https://github-readme-stats.vercel.app/api?username=gershift&show_icons=true&hide_border=true&bg_color=00000000&title_color=38bdf8&text_color=a9c2da&icon_color=38bdf8&include_all_commits=true&count_private=true&rank_icon=github" width="414" alt="GitHub stats">
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gershift&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=38bdf8&text_color=a9c2da">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=gershift&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=0284c7&text_color=475569">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gershift&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=38bdf8&text_color=a9c2da" width="414" alt="Top languages">
-  </picture>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=gershift&hide_border=true&background=00000000&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8&currStreakNum=EAF2FB&sideNums=A9C2DA&sideLabels=8AA2BF&dates=6B87A8">
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=gershift&hide_border=true&background=00000000&ring=0284C7&fire=EA580C&currStreakLabel=0284C7&currStreakNum=0F172A&sideNums=475569&sideLabels=54708D&dates=94A3B8">
@@ -120,7 +102,25 @@ gerson@venezuela:~$ █</pre>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gershift&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gershift&theme=tokyonight">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gershift&theme=github">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gershift&theme=tokyonight" width="32%" alt="Repos per language">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gershift&theme=tokyonight">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gershift&theme=github">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gershift&theme=tokyonight" width="32%" alt="Most commit language">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gershift&theme=tokyonight">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gershift&theme=github">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gershift&theme=tokyonight" width="32%" alt="Productive time">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gershift&theme=tokyo-night&hide_border=true&area=true&custom_title=Commit%20History" width="100%" alt="Contribution graph">
 </p>
 
 <p align="center">
@@ -140,7 +140,8 @@ gerson@venezuela:~$ █</pre>
 </h2>
 
 <p align="center">
-  <a href="https://www.chess.com/member/enogma"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-chess-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/btn-chess-light.svg"><img src="./assets/btn-chess-dark.svg" height="42" alt="Chess.com — enogma"></picture></a>
+  <a href="https://discord.com/users/767526624102055947"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://www.chess.com/member/enogma"><img src="https://img.shields.io/badge/Chess.com-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Chess.com"></a>
 </p>
 
 <p align="center">
